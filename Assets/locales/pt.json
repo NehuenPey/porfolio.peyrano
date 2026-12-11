@@ -35,6 +35,7 @@
   "content.en-desarrollo": "Em desenvolvimento",
   "content.finalizado" : "Finalizado",
   "content.plataforma-de-comercio-electronico-para-muebles-artesan": "Plataforma de comércio eletrônico de móveis artesanais. Participação no desenvolvimento do backend, APIs REST, gerenciamento de produtos e pedidos, autenticação de usuários e integração com MongoDB em uma equipe que utiliza a metodologia Scrum.",
+  "content.probar-sistema": "Testear sistema",
   "content.ver-repositorio": "Ver repositório",
   "content.proyecto-personal": "Projeto pessoal",
   "content.api-rest-para-administrar-propiedades-inmobiliarias-inc": "API REST para gerenciar imóveis. Inclui operações CRUD, validações, persistência com Entity Framework Core, autenticação baseada em JWT e documentação com OpenAPI.",
