@@ -36,9 +36,9 @@ Portfolio personal para presentar mi perfil profesional, tecnologías, proyectos
 │   │   └── pt.json
 │   ├── img/
 │   └── pdf/
-│       ├── PeyranoNehuen_CV_ES.pdf.pdf
-│       ├── PeyranoNehuen_CV_EN.pdf.pdf
-│       └── PeyranoNehuen_CV_PT.pdf.pdf
+│       ├── PeyranoNehuen_CV_ES.pdf
+│       ├── PeyranoNehuen_CV_EN.pdf
+│       └── PeyranoNehuen_CV_PT.pdf
 ├── index.html
 └── README.md
 ```

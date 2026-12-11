@@ -2,9 +2,9 @@
   const STORAGE_KEY = "nehuen-portfolio-language";
   const SUPPORTED_LANGUAGES = ["es", "en", "pt"];
   const CV_FILES = {
-    es: "Assets/pdf/PeyranoNehuen_CV_ES.pdf.pdf",
-    en: "Assets/pdf/PeyranoNehuen_CV_EN.pdf.pdf",
-    pt: "Assets/pdf/PeyranoNehuen_CV_PT.pdf.pdf",
+    es: "Assets/pdf/PeyranoNehuen_CV_ES.pdf",
+    en: "Assets/pdf/PeyranoNehuen_CV_EN.pdf",
+    pt: "Assets/pdf/PeyranoNehuen_CV_PT.pdf",
   };
   const state = { language: "es", dictionaries: {} };
 
